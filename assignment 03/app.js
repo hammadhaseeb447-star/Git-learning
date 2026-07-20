@@ -61,12 +61,12 @@
 // Array Operations
 
 // let arr = ["Ali","Ayaan","Sara", "Ibrahim"];
-// // Add Fatima to the end of the array
-// arr.push("Aliza");
+// // Add Ali to the end of the array
+// arr.push("sara");
 // // Remove the first element from the array
 // arr.shift();
 // // Add Usman to the beginning of the array
-// arr.unshift("Usman");
+// arr.unshift("Ibrahim");
 // // remove the last element from the array
 // arr.pop();
 
@@ -96,8 +96,8 @@
 // Creating a student object
 
 // let student = {
-//     name: "Yahya",
-//     age: 23,
+//     name: "Hammad",
+//     age: 21,
 //     city: "Karachi",
 //     course: "Computer Science"
 // };
